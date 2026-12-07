@@ -53,12 +53,12 @@
                 <input type="tel" id="telefone" name="telefone"
                     placeholder="(00) 00000-0000" maxlength="15">
 
-              <div class="termos">
-    <input type="checkbox" id="termos" name="termos">
-    <label for="termos">
-        Declaro que li e concordo com os <span>Termos e Condições</span> e com a <span>Política de Privacidade</span>.
-    </label>
-</div>
+                <div class="termos">
+                    <input type="checkbox" id="termos" name="termos">
+                    <label for="termos">
+                        Declaro que li e concordo com os <span>Termos e Condições</span> e com a <span>Política de Privacidade</span>.
+                    </label>
+                </div>
 
                 <div class="botoes">
                     <button type="reset">Cancelar</button>
@@ -83,5 +83,17 @@
 
     </main>
 
+    <div id="modal-sucesso" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" hidden>
+        <div class="modal-box">
+            <h2 id="modal-titulo">Inscrição realizada com sucesso!</h2>
+            <p id="modal-descricao">Seus dados foram validados e sua inscrição no Programa Trilhas foi confirmada.</p>
+            <div class="modal-acoes">
+                <button type="button" id="btn-fechar-modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
+
 </html>
